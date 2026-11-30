@@ -11,4 +11,6 @@
 - [x] Reorganize projects with category filtering, counts, real-time search, and empty state
 - [x] Remove forced equal heights and excess empty space from every project card
 - [x] Final audit: five-second clarity, search and AI-search visibility fixes
+- [ ] Implement uploaded complete portfolio redesign brief in stages while preserving working integrations and project records
+- [ ] Review and use the five uploaded project screenshots as truthful project evidence
 - [ ] Groq model failover for the AI assistant — blocked: assistant runs in a separate project (agbaje-assistance.lovable.app)
