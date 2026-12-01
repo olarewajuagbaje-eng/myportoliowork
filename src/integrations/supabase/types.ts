@@ -24,6 +24,7 @@ export type Database = {
           slug: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -59,6 +60,7 @@ export type Database = {
           id: string
           visitor_hash: string
         }
+        ComputedFields: never
         Insert: {
           comment_id: string
           created_at?: string
@@ -98,6 +100,7 @@ export type Database = {
           status: Database["public"]["Enums"]["comment_status"]
           visitor_hash: string | null
         }
+        ComputedFields: never
         Insert: {
           author_email?: string | null
           author_name: string
@@ -150,11 +153,11 @@ export type Database = {
       featured_projects: {
         Row: {
           created_at: string
-          cta: Json
+          cta: NonNullable<Json>
           eyebrow: string
           headline: string
           id: string
-          kpis: Json
+          kpis: NonNullable<Json>
           name: string
           problem: string
           published: boolean
@@ -167,13 +170,14 @@ export type Database = {
           theme_class: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
-          cta: Json
+          cta: NonNullable<Json>
           eyebrow?: string
           headline: string
           id?: string
-          kpis?: Json
+          kpis?: NonNullable<Json>
           name: string
           problem?: string
           published?: boolean
@@ -188,11 +192,11 @@ export type Database = {
         }
         Update: {
           created_at?: string
-          cta?: Json
+          cta?: NonNullable<Json>
           eyebrow?: string
           headline?: string
           id?: string
-          kpis?: Json
+          kpis?: NonNullable<Json>
           name?: string
           problem?: string
           published?: boolean
@@ -224,6 +228,7 @@ export type Database = {
           suggested_response: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           auto_reply_message?: string | null
           auto_reply_sent?: boolean
@@ -268,6 +273,7 @@ export type Database = {
           source: string | null
           status: Database["public"]["Enums"]["subscriber_status"]
         }
+        ComputedFields: never
         Insert: {
           confirm_token?: string | null
           confirmed_at?: string | null
@@ -295,6 +301,7 @@ export type Database = {
           post_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -324,6 +331,7 @@ export type Database = {
           post_id: string
           visitor_hash: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -357,6 +365,7 @@ export type Database = {
           sort_order: number
           url: string
         }
+        ComputedFields: never
         Insert: {
           alt?: string | null
           caption?: string | null
@@ -392,6 +401,7 @@ export type Database = {
           post_id: string
           tag_id: string
         }
+        ComputedFields: never
         Insert: {
           post_id: string
           tag_id: string
@@ -437,6 +447,7 @@ export type Database = {
           updated_at: string
           view_count: number
         }
+        ComputedFields: never
         Insert: {
           author_id?: string | null
           body?: string
@@ -501,6 +512,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           bio?: string | null
@@ -527,6 +539,7 @@ export type Database = {
           project_slug: string
           session_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           event_type: string
@@ -550,6 +563,7 @@ export type Database = {
           name: string
           slug: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -571,6 +585,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -598,6 +613,7 @@ export type Database = {
           project_slug: string | null
           secondary_clicks: number | null
         }
+        ComputedFields: never
         Relationships: []
       }
     }
