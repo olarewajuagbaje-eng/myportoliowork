@@ -13,4 +13,5 @@
 - [x] Final audit: five-second clarity, search and AI-search visibility fixes
 - [ ] Implement uploaded complete portfolio redesign brief in stages while preserving working integrations and project records
 - [ ] Review and use the five uploaded project screenshots as truthful project evidence
+- [ ] Fix contact submission states: validate, report actual delivery/errors, prevent stuck state, preserve failed input
 - [ ] Groq model failover for the AI assistant — blocked: assistant runs in a separate project (agbaje-assistance.lovable.app)
